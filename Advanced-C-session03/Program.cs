@@ -14,6 +14,8 @@
             // use BCL 
             LibraryEngine.ProcessBook(books,BookFunctions.GetAuthors); // Alice, Bob /n Charlie
 
+            //Anonymous Method (GetISBN)
+            LibraryEngine.ProcessBook(books, delegate (Book b) { return b.ISBN; }); // 123 /n 456
 
 
         }
