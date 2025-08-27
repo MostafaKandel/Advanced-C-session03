@@ -4,7 +4,18 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            List<Book> books = new List<Book>
+        {
+            new Book("123", "C# Basics", new string[] { "Alice", "Bob" }, new DateTime(2020, 5, 1), 29.99m),
+            new Book("456", "Advanced C#", new string[] { "Charlie" }, new DateTime(2021, 7, 15), 49.99m)
+        };
+
+
+            // use BCL 
+            LibraryEngine.ProcessBook(books,BookFunctions.GetAuthors); // Alice, Bob /n Charlie
+
+
+
         }
     }
 }
