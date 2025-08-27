@@ -10,17 +10,17 @@ namespace Advanced_C_session03
     {
         public static string GetTitle(Book B)
         {
-            throw new NotImplementedException();
+            return B.Title;
         }
 
         public static string GetAuthors(Book B)
         {
-            throw new NotImplementedException();
+            return string.Join(", ", B.Authors);
         }
 
         public static string GetPrice(Book B)
         {
-            throw new NotImplementedException();
+            return B.Price.ToString("C");
         }
     }
 }

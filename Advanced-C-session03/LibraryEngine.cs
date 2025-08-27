@@ -6,9 +6,10 @@ using System.Threading.Tasks;
 
 namespace Advanced_C_session03
 {
+    public delegate string BookProcessDelegate(Book b);
     public class LibraryEngine
     {
-        public static void ProcessBook(List<Book> bList, fptr )
+        public static void ProcessBook(List<Book> bList,BookProcessDelegate fptr )
         {
             foreach (Book b in bList)
             {

@@ -14,16 +14,21 @@ namespace Advanced_C_session03
         public DateTime PublicationDate { get; set; }
         public decimal Price { get; set; }
 
-        // Constructor
+        
         public Book(string _ISBN, string _Title, string[] _Authors, DateTime _PublicationDate, decimal _Price)
         {
-           throw new NotImplementedException();
+           ISBN = _ISBN;
+           Title = _Title;
+           Authors = _Authors;
+           PublicationDate = _PublicationDate;
+           Price = _Price;
         }
 
-        // Override ToString
+      
         public override string ToString()
         {
-            throw new NotImplementedException();
+            return $"{Title} by {string.Join(", ", Authors)}, ISBN: {ISBN}, " +
+               $"Published: {PublicationDate.ToShortDateString()}, Price: {Price:C}";
         }
     }
 }
