@@ -17,6 +17,8 @@
             //Anonymous Method (GetISBN)
             LibraryEngine.ProcessBook(books, delegate (Book b) { return b.ISBN; }); // 123 /n 456
 
+            //Lambda Expression (GetPublicationDate)
+            LibraryEngine.ProcessBook(books, b => b.PublicationDate.ToShortDateString()); // 5/1/2020 /n 7/15/2021
 
         }
     }
